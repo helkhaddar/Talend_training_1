@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_MN6n8OgdEfGYKvUCLcbbtw" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_MN6n8egdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_dbSchema_bronze" prompt="snc_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="PUBLIC"/>
+  <contextParameter xmi:id="_MN6n8ugdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_jdbcParameters" prompt="snc_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_MN6n8-gdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_loginTimeout" prompt="snc_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="15"/>
+  <contextParameter xmi:id="_MN6n9OgdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_account" prompt="snc_snowflake_account?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="XZQTQKS-UL20790"/>
+  <contextParameter xmi:id="_MN6n9egdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_database" prompt="snc_snowflake_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="TALEND_TRAINING"/>
+  <contextParameter xmi:id="_MN6n9ugdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_role" prompt="snc_snowflake_role?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_MN6n9-gdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_userId" prompt="snc_snowflake_userId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="HELKHADDAR"/>
+  <contextParameter xmi:id="_MN6n-OgdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_password" prompt="snc_snowflake_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:NpDm29gKzG5i503TEXF8vknit1J9rZl8t07ZkfFEn1mJAjPO2yWpNw=="/>
+  <contextParameter xmi:id="_MN6n-egdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_warehouse" prompt="snc_snowflake_warehouse?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_MN6n-ugdEfGYKvUCLcbbtw" comment="" name="snc_snowflake_jdbcUrlSuffix" prompt="snc_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=".snowflakecomputing.com"/>
+  <contextParameter xmi:id="_ACKF0PSLEfGSXu1BX01BIQ" comment="" name="snc_snowflake_dbSchema_silver" prompt="snc_snowflake_dbSchema_silver?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_ACKF0fSLEfGSXu1BX01BIQ" comment="" name="snc_snowflake_dbSchema_gold" prompt="snc_snowflake_dbSchema_gold?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+</talendfile:ContextType>

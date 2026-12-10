@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_CZfDYfSoEfGSXu1BX01BIQ" name="magasins" dataPackage="_CZfDYvSoEfGSXu1BX01BIQ" Server="Localhost 127.0.0.1" FilePath="C:/Talend-file/Input_file/referentiels/magasins.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_CZfDYvSoEfGSXu1BX01BIQ" name="default" dataManager="_CZfDYfSoEfGSXu1BX01BIQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_CZfDY_SoEfGSXu1BX01BIQ" id="_2POF8PSnEfGSXu1BX01BIQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDZPSoEfGSXu1BX01BIQ" label="magasin_id" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDZfSoEfGSXu1BX01BIQ" label="nom" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDZvSoEfGSXu1BX01BIQ" label="ville" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDZ_SoEfGSXu1BX01BIQ" label="region" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDaPSoEfGSXu1BX01BIQ" label="surface_m2" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CZfDafSoEfGSXu1BX01BIQ" label="date_ouverture" length="-1" talendType="id_Date" pattern="&quot;dd/MM/yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
