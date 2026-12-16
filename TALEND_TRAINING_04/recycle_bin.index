@@ -1,2 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin"/>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin">
+  <deletedItems id="_MNo7IOgdEfGYKvUCLcbbtw" path="" type="CONTEXT"/>
+  <deletedItems id="_-DO6oOgLEfGYKvUCLcbbtw" path="FileManagement" type="CONTEXT"/>
+  <deletedItems id="_LdQ9QPhnEfGG7soP8E9SGw" path="" type="JSON"/>
+  <deletedItems id="_9lxpMPiLEfGG7soP8E9SGw" path="Projet/BRONZE" type="PROCESS"/>
+  <deletedItems id="_IWK0QPLnEfGSXu1BX01BIQ" path="Projet/BRONZE" type="PROCESS"/>
+  <deletedItems id="_7UPWIPhkEfGG7soP8E9SGw" path="Projet/BRONZE/Subjob" type="PROCESS"/>
+  <deletedItems id="_q6wDoPVNEfGSXu1BX01BIQ" path="Projet/BRONZE/Subjob" type="PROCESS"/>
+  <deletedItems id="_zA7FUPSkEfGSXu1BX01BIQ" path="Projet/BRONZE/Subjob" type="PROCESS"/>
+</recyclebin:RecycleBin>

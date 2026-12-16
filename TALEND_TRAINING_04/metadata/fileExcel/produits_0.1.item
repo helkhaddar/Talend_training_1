@@ -11,13 +11,13 @@
   </TalendMetadata:FileExcelConnection>
   <orgomg.cwm.resource.record:RecordFile xmi:id="_4quMIvS0EfGSXu1BX01BIQ" name="default" dataManager="_4quMIfS0EfGSXu1BX01BIQ">
     <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_4quMI_S0EfGSXu1BX01BIQ" id="_eUBlMPS0EfGSXu1BX01BIQ" label="metadata">
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMJPS0EfGSXu1BX01BIQ" label="produit_id" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMJPS0EfGSXu1BX01BIQ" label="produit_id" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMJfS0EfGSXu1BX01BIQ" label="libelle" length="30" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMJvS0EfGSXu1BX01BIQ" label="categorie" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMJ_S0EfGSXu1BX01BIQ" label="sous_categorie" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMKPS0EfGSXu1BX01BIQ" label="marque" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMKfS0EfGSXu1BX01BIQ" label="prix_catalogue" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMKvS0EfGSXu1BX01BIQ" label="cout_unitaire" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMKfS0EfGSXu1BX01BIQ" label="prix_catalogue" length="-1" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4quMKvS0EfGSXu1BX01BIQ" label="cout_unitaire" length="-1" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
     </ownedElement>
   </orgomg.cwm.resource.record:RecordFile>
 </xmi:XMI>
